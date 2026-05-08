@@ -1,16 +1,29 @@
-## Hi there 👋
+# Olá, eu sou Daniel Noberto 👋
 
-<!--
-**Da-Nob/Da-Nob** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Sou estudante de Análise e Desenvolvimento de Sistemas no IFCE, com foco em desenvolvimento web e construção de projetos práticos.
 
-Here are some ideas to get you started:
+Atualmente estou estudando e desenvolvendo projetos com HTML, CSS, JavaScript, React, Java, Spring Boot, Python, SQL e MongoDB.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Tecnologias
+
+- HTML, CSS e JavaScript
+- React
+- Java e Spring Boot
+- Python
+- SQL e MongoDB
+- Git e GitHub
+
+## 📌 Projetos em destaque
+
+- Portfólio pessoal
+- Site inspirado na apresentação do iPhone 15
+- Jogo Mata Mosquito em JavaScript
+
+## 🎯 Objetivo
+
+Busco oportunidades de estágio ou projetos na área de desenvolvimento de software, especialmente com desenvolvimento web, backend e aplicações full stack.
+
+## 📫 Contato
+
+- LinkedIn: https://www.linkedin.com/in/da-nob
+- GitHub: https://github.com/Da-Nob
